@@ -77,11 +77,7 @@ class BinaryTree{
 
     maxDepth(node){
         if(node === null) return null
-
-        const leftDepth = this.maxDepth(node.left)
-        const rightDepth = this.maxDepth(node.right)
-
-        return 1+this.maxDepth(leftDepth, rightDepth)
+        return 1+Math.max(this.maxDepth(node.right), this.maxDepth(node.left))
     }
 
     isSameTree(p, q){
