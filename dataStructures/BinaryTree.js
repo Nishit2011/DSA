@@ -44,6 +44,7 @@ class BinaryTree{
     print(){
         if(this.root === null){
             console.log("Tree is empty")
+            return
         }
         const queue = [this.root]
 
